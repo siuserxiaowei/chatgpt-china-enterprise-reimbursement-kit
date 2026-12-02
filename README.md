@@ -1,10 +1,45 @@
-# ChatGPT 企业采购、国内增值税开票与 OA 报销开源模板库（2026-2027 实务版）
+<div align="center">
+
+# ChatGPT & Gemini 企业采购、国内增值税开票与 OA 报销开源模板库（2026-2027 实务版）
+
+**面向中国大陆企业（研发 / 产品 / 市场 / 行政 / 管理层）与高校课题组（国自然 / 省部级纵向 / 企业横向课题）的 AI 订阅合规采购、国内数电普票与 6% 增值税专用发票开票、会计分录、三方比价与 OA 报销一站式开源工具箱**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Scope](https://img.shields.io/badge/Scope-中国大陆企业与高校财务实务-0f766e.svg)](#模板目录)
-[![Invoice](https://img.shields.io/badge/VAT-中国大陆数电普票%20%2F%206%25%20专票-2563eb.svg)](#核心实务参考指南)
+[![Release](https://img.shields.io/github/v/release/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit?color=0f766e&label=Release)](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit/releases)
+[![Last Commit](https://img.shields.io/github/last-commit/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit?color=2563eb)](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit/commits/main)
+[![GitHub Stars](https://img.shields.io/github/stars/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit?style=flat&color=f59e0b)](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit/stargazers)
+[![Python 3 Zero-Dep](https://img.shields.io/badge/Python-3.8%2B%20Zero--Dep%20CLI-3776ab.svg)](#本地命令行税负对比工具python-3--零依赖)
+[![Templates](https://img.shields.io/badge/Templates-4%20套%20OA%2F财务%2F高校模板-10b981.svg)](#模板目录可直接复制使用)
 
-面向中国大陆企业（研发 / 产品 / 市场 / 行政 / 管理层）与高校课题组（国自然 / 省部级纵向 / 企业横向课题）的 **ChatGPT（Plus / 5x / 20x / Codex）及 Gemini（Pro / Ultra）合规采购、国内增值税开票、会计分录与 OA 报销开源模板库**。所有模板均可直接复制粘贴到钉钉、飞书、泛微、企业微信或高校计财处系统中使用。
+**简体中文** | [繁體中文](README_ZH-TW.md) | [English](README_EN.md)
+
+[企业对公采购与 6% 专票](https://payforgpt.com/qiye-caigou) · [国内开票报销总指南](https://payforgpt.com/chatgpt-invoice-reimbursement) · [6% 专票抵扣试算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [跨境税负对比计算器](https://payforgpt.com/tools/cross-border-tax-compare) · [三方比价与验收单生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator)
+
+</div>
+
+---
+
+> 所有模板均可直接复制粘贴到**钉钉、飞书、泛微、企业微信、金蝶/用友**或**高校计财处系统**中使用；配套零依赖 Python 3 本地税负测算 CLI 与 5 款免登录浏览器端 B2B 交互工具。
+
+<p align="center">
+  <img src="assets/01-zhihu-reimburse-3flow-flowchart.png" alt="海外 AI 订阅报销避坑：美元收据退单 vs 国内数电发票三流合一流程图" width="100%" />
+</p>
+<p align="center"><sub>图 1：海外英文 USD Receipt 常见退单路径 vs 国内合规数电发票“合同流、资金流、发票流”三流合一闭环</sub></p>
+
+---
+
+## 目录
+
+- [为什么海外英文 USD Invoice 在国内财务与高校审计中经常卡单？](#为什么海外英文-usd-invoice-在国内财务与高校审计中经常卡单)
+- [2026 年底关账与研发团队席位配比图谱](#2026-年底关账与研发团队席位配比图谱)
+- [模板目录（可直接复制使用）](#模板目录可直接复制使用)
+- [本地命令行税负对比工具（Python 3 · 零依赖）](#本地命令行税负对比工具python-3--零依赖)
+- [5 款免费浏览器端 B2B 交互工具（免登录、零上传、纯本地计算）](#5-款免费浏览器端-b2b-交互工具免登录零上传纯本地计算)
+- [核心实务参考指南](#核心实务参考指南)
+- [🤝 Online Tools & Compliant Billing（在线工具与合规开票服务）](#-online-tools--compliant-billing在线工具与合规开票服务)
+- [合规边界与服务说明](#合规边界与服务说明)
+- [关联开源文档矩阵](#关联开源文档矩阵)
+- [贡献、健康监测与 Star History](#贡献健康监测与-star-history)
 
 ---
 
@@ -27,6 +62,22 @@
 
 ---
 
+## 2026 年底关账与研发团队席位配比图谱
+
+年末预算关账与研发团队多档位席位（ChatGPT Plus / 5x / 20x / Codex 与 Gemini Pro / Ultra）立项，可参考以下标准节奏与配比模型：
+
+<p align="center">
+  <img src="assets/03-b2b-december-closing-timeline.png" alt="2026 年 12 月企业与高校 AI 采购关账时间轴：4 步拿到当年数电发票" width="100%" />
+</p>
+<p align="center"><sub>图 2：企业 / 高校年度财务关账 4 步节点（建议提前预留 3–5 个工作日完成对公审批与三流核验）</sub></p>
+
+<p align="center">
+  <img src="assets/04-b2b-dev-team-quota-budget-map.png" alt="12 月 Codex 共享额度调整后 5 / 20 / 50 人研发团队 AI 席位配比图" width="100%" />
+</p>
+<p align="center"><sub>图 3：5 / 20 / 50 人研发团队分层席位配置与财务对公方案参考（详见模板 04）</sub></p>
+
+---
+
 ## 模板目录（可直接复制使用）
 
 | 序号 | 模板文件 | 适用场景与核心内容 |
@@ -35,6 +86,23 @@
 | 02 | [templates/02-accounting-entries-and-tax-codes.md](templates/02-accounting-entries-and-tax-codes.md) | **会计分录、合法税收分类编码与跨境税负对比**：管理费用 vs 研发支出（高企加计扣除辅助账要点）、合法税目 vs“办公用品”红线、境外代扣 6% 增值税 vs 国内 6% 专票对比 |
 | 03 | [templates/03-university-grant-bid-and-acceptance.md](templates/03-university-grant-bid-and-acceptance.md) | **高校/国自然/横向课题采购归档模板**：《三方比价与选型说明表》与《AI 技术服务项目验收单》（含预算科目对齐清单） |
 | 04 | [templates/04-dev-team-5-20-50-budget-proposal.md](templates/04-dev-team-5-20-50-budget-proposal.md) | **5 / 20 / 50 人研发团队年度预算测算方案与离职交接 SOP**：ChatGPT Plus / 5x / 20x / Codex（及可选 Gemini Pro / Ultra）分层配置模型、公式化预算表与员工离职回收清单 |
+
+---
+
+## 本地命令行税负对比工具（Python 3 · 零依赖）
+
+除了在线网页工具外，本仓库提供纯本地命令行脚本 [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py)，一键测算「海外美元无票直付（含理论跨境 6% 增值税代扣参考）」与「国内合规主体 6% 专票进项抵扣 / 高企研发费用加计扣除」的综合净成本并输出 Markdown 汇总表：
+
+```bash
+# 示例 1：5 席 × 12 个月，一般纳税人（默认参考 20x 满 5 套起 ¥1,520/套含 6% 专票）
+python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer general
+
+# 示例 2：5 席 × 12 个月，高新技术企业（6% 专票 + 研发费用税前加计扣除）
+python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer hightech
+
+# 查看全部参数（支持 general / hightech / small / university）
+python3 scripts/vat_deduction_calc.py --help
+```
 
 ---
 
@@ -69,39 +137,50 @@
 
 ---
 
+## 🤝 Online Tools & Compliant Billing（在线工具与合规开票服务）
+
+本开源模板库由 **[PayForGPT](https://payforgpt.com/)** 持续整理与维护，旨在帮助中国大陆企业财务、研发团队及高校科研课题组以低摩擦方式完成 AI 订阅合规采购与报销归档。
+
+| 采购场景 | 开票与结算支持 | 政策与入口 |
+| :--- | :--- | :--- |
+| **研发团队批量采购（ChatGPT 20x）** | 对公银行转账 + 电子采购合同 + **6% 增值税专用发票** | **ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 增值税专用发票** → [企业对公采购专区](https://payforgpt.com/qiye-caigou) |
+| **个人 / 1–4 席 / 高校公务卡垫付** | 支付宝实名支付 / 对公转账 + 中国大陆正规数电普票 / 专票 | 实时目录价格与开通方式见 → [实时价格目录](https://payforgpt.com/price) · [Gemini Pro / Ultra 专区](https://payforgpt.com/gemini-pro) |
+| **零成本预算测算与 OA 归档工具** | 浏览器纯本地运行，免注册登录，不上传企业数据 | [6% 专票试算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [比价表与验收单生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator) |
+
+---
+
 ## 合规边界与服务说明
 
 为确保信息透明与合规使用，请在使用本模板库及关联工具前知悉以下边界声明：
 
-1. **独立第三方定位**：PayForGPT 为独立第三方技术服务与采购履约服务提供方，与 OpenAI、Google 等海外服务商无官方隶属、授权代理或合资关系。
-2. **支付方式边界**：仅支持 **支付宝（Alipay）** 与 **中国大陆企业对公银行转账**；**不支持微信支付**，亦不支持 USDT 等任何加密货币结算。
+1. **独立第三方定位**：PayForGPT 为独立第三方技术服务与采购履约服务提供方，与 OpenAI、Google、Anthropic 等海外服务商无官方隶属、授权代理或合资关系。
+2. **支付方式边界**：仅支持 **支付宝（Alipay）** 与 **中国大陆企业对公银行转账 / 人工转账**；**不支持微信支付**，亦不支持 USDT 等任何加密货币结算。
 3. **发票与税种边界**：开具中国大陆正规增值税电子发票（数电普通发票或 6% 增值税专用发票），发票内容须与真实采购的技术服务业务一致，严禁虚开或套开不实品名。
-4. **退款政策边界**：退款仅适用于约定情形（如服务开通失败或符合服务协议的按比例退费规则），具体判定标准与时效请以 [PayForGPT 退款政策](https://payforgpt.com/refund) 公示条款为准。
-5. **免责声明**：本开源仓库中的 OA 模板、会计分录示例、税收分类编码参考及预算模型均基于中国大陆常规企业与高校财税实务整理，**不构成正式税务师、注册会计师或法律意见**。实际入账科目、研发加计扣除认定及科研经费列支口径，请以贵单位财务制度、主管税务机关及高校计财处最新规定为准；实际产品价格以官网实时页面报价为准。
-
----
-
-## 贡献与反馈
-
-欢迎企业财务、研发管理者、高校科研助理提交 Issue 或 Pull Request，补充不同 OA 系统（如金蝶云星瀚、用友 BIP、泛微 e-cology、高校天财/复翼系统）的字段适配经验。本仓库采用 [MIT License](LICENSE) 开源。
-
----
-
-## 本地命令行税负对比工具（Python 3 · 零依赖）
-
-除了在线网页工具外，本仓库提供纯本地命令行脚本 [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py)，一键测算「海外美元无票直付（含理论跨境 6% 增值税代扣参考）」与「国内合规主体 6% 专票进项抵扣 / 高企 100% 研发加计扣除」的综合净成本并输出 Markdown 汇总表：
-
-```bash
-# 示例：5 席 × 12 个月，高新技术企业（6% 专票 + 100% 研发加计扣除）
-python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer hightech
-
-# 查看全部参数（支持 general / hightech / small / university）
-python3 scripts/vat_deduction_calc.py --help
-```
+4. **库存与品类边界**：当前支持 ChatGPT（Plus / 5x / 20x / Codex）与 Gemini（Pro / Google AI Ultra）合规履约与开票；**暂不提供 Claude Pro 自动发货库存**（相关文档仅作企业报销合规边界科普）。
+5. **退款政策边界**：常规订单遵循**充值失败全额退款**原则；针对 Gemini 土耳其区订阅遵循**质保订阅，非违规掉订阅按剩余天数按比例退款，封号不换**规则。完整判定标准与时效请以 [PayForGPT 退款政策](https://payforgpt.com/refund) 公示条款为准。
+6. **免责声明**：本开源仓库中的 OA 模板、会计分录示例、税收分类编码参考及预算模型均基于中国大陆常规企业与高校财税实务整理，**不构成正式税务师、注册会计师或法律意见**。实际入账科目、研发加计扣除认定及科研经费列支口径，请以贵单位财务制度、主管税务机关及高校计财处最新规定为准；实际零售价格请以 [官网实时价格目录](https://payforgpt.com/price) 及 [Gemini 专区](https://payforgpt.com/gemini-pro) 为准。
 
 ---
 
 ## 关联开源文档矩阵
 
-- **国内企业开票与高校报销全量指南**：[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)（[网页版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/)）
-- **2026 港澳台（香港・澳門・台灣 + 香港英文）ChatGPT & Gemini 實戰手冊**：[siuserxiaowei/hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)（[網頁版](https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/)）
+| 开源仓库 | 核心定位 | 适合人群 | 在线阅读（GitHub Pages） |
+| :--- | :--- | :--- | :--- |
+| **[chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)**（本仓库） | OA 报销附言、会计分录、高校比价验收模板 + Python 6% 专票税负试算 CLI | 企业财务、研发负责人、高校科研助理 | [打开网页版](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
+| **[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票全量自查手册 | 一般纳税人企业、小规模/工作室、高校师生 | [打开网页版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
+| **[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)** | 2026 港澳台（香港・澳門・台灣 + 香港英文）ChatGPT & Gemini 實戰與報帳手冊 | 香港/澳門/台灣個人與大灣區跨境團隊 | [打開網頁版](https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/) |
+
+---
+
+## 贡献、健康监测与 Star History
+
+- **欢迎贡献**：欢迎企业财务、研发管理者、高校科研助理提交 Issue 或 Pull Request，补充不同 OA 系统（如金蝶云星瀚、用友 BIP、泛微 e-cology、高校天财/复翼系统）的字段适配经验。本仓库采用 [MIT License](LICENSE) 开源。
+- **每周自动巡检**：仓库已配置 GitHub Actions 每周一自动校验 Python CLI 脚本与核心工具链接可达性，最新巡检报告见 [`HEALTH.md`](HEALTH.md)。
+
+<a href="https://star-history.com/#siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit&type=Date" width="100%" />
+  </picture>
+</a>

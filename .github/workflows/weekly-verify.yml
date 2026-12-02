@@ -1,0 +1,90 @@
+name: Weekly Health & Freshness Verify
+
+on:
+  schedule:
+    - cron: '0 2 * * 1' # Every Monday at 02:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify Python VAT deduction CLI & PayForGPT core URLs
+        run: |
+          set -euo pipefail
+          TIMESTAMP_UTC=$(date -u +"%Y-%m-%d %H:%M UTC")
+
+          CLI_HELP_STATUS="PASS"
+          if ! python3 scripts/vat_deduction_calc.py --help >/dev/null; then
+            CLI_HELP_STATUS="FAIL"
+          fi
+
+          CLI_SAMPLE_STATUS="PASS"
+          if ! python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer general | grep -q "综合实际净成本参考"; then
+            CLI_SAMPLE_STATUS="FAIL"
+          fi
+
+          URLS=(
+            "https://payforgpt.com/qiye-caigou"
+            "https://payforgpt.com/chatgpt-invoice-reimbursement"
+            "https://payforgpt.com/tools/cross-border-tax-compare"
+            "https://payforgpt.com/tools/procurement-bid-acceptance-generator"
+            "https://payforgpt.com/tools/invoice-reimbursement-check"
+            "https://payforgpt.com/tools/procurement-docs-generator"
+            "https://payforgpt.com/price"
+            "https://payforgpt.com/gemini-pro"
+          )
+
+          {
+            echo "# Repository Health & Link Verification"
+            echo ""
+            echo "Last verified (UTC): \`${TIMESTAMP_UTC}\`"
+            echo ""
+            echo "## Local Python CLI Verification"
+            echo ""
+            echo "| Check | Command | Status |"
+            echo "| :--- | :--- | :---: |"
+            echo "| CLI Help | \`python3 scripts/vat_deduction_calc.py --help\` | ${CLI_HELP_STATUS} |"
+            echo "| Sample 5x12 Calculation | \`python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer general\` | ${CLI_SAMPLE_STATUS} |"
+            echo ""
+            echo "## Core PayForGPT Tools & Procurement URL Reachability"
+            echo ""
+            echo "| Endpoint | HTTP Status | Result |"
+            echo "| :--- | :---: | :---: |"
+            for url in "${URLS[@]}"; do
+              code=$(curl -sS -o /dev/null -w "%{http_code}" -L --max-time 15 "$url" || echo "000")
+              result="OK"
+              if [ "$code" != "200" ]; then
+                result="WARN"
+              fi
+              echo "| ${url} | \`${code}\` | ${result} |"
+            done
+          } > HEALTH.md
+
+          if [ "$CLI_HELP_STATUS" != "PASS" ] || [ "$CLI_SAMPLE_STATUS" != "PASS" ]; then
+            echo "CLI verification failed!"
+            exit 1
+          fi
+
+      - name: Commit updated HEALTH.md if changed
+        run: |
+          if [ -n "$(git status --porcelain HEALTH.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add HEALTH.md
+            git commit -m "chore(health): weekly verify CLI and core links [skip ci]"
+            git push
+          else
+            echo "No changes to HEALTH.md"
+          fi
