@@ -169,6 +169,7 @@ python3 scripts/vat_deduction_calc.py --help
 | **[chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)**（本仓库） | OA 报销附言、会计分录、高校比价验收模板 + Python 6% 专票税负试算 CLI | 企业财务、研发负责人、高校科研助理 | [打开网页版](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
 | **[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票全量自查手册 | 一般纳税人企业、小规模/工作室、高校师生 | [打开网页版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
 | **[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)** | 2026 港澳台（香港・澳門・台灣 + 香港英文）ChatGPT & Gemini 實戰與報帳手冊 | 香港/澳門/台灣個人與大灣區跨境團隊 | [打開網頁版](https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/) |
+| **[chatgpt-env-pow-doctor](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor)** | 零依赖 Node.js / Python CLI + Agent Skill：实测 ChatGPT / Codex / Gemini 降智 PoW、IP/ASN 风险与节点延迟 | 开发者、港澳台与内地重度 AI 用户 | [打开仓库](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor) |
 
 ---
 
