@@ -84,3 +84,24 @@
 ## 贡献与反馈
 
 欢迎企业财务、研发管理者、高校科研助理提交 Issue 或 Pull Request，补充不同 OA 系统（如金蝶云星瀚、用友 BIP、泛微 e-cology、高校天财/复翼系统）的字段适配经验。本仓库采用 [MIT License](LICENSE) 开源。
+
+---
+
+## 本地命令行税负对比工具（Python 3 · 零依赖）
+
+除了在线网页工具外，本仓库提供纯本地命令行脚本 [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py)，一键测算「海外美元无票直付（含理论跨境 6% 增值税代扣参考）」与「国内合规主体 6% 专票进项抵扣 / 高企 100% 研发加计扣除」的综合净成本并输出 Markdown 汇总表：
+
+```bash
+# 示例：5 席 × 12 个月，高新技术企业（6% 专票 + 100% 研发加计扣除）
+python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer hightech
+
+# 查看全部参数（支持 general / hightech / small / university）
+python3 scripts/vat_deduction_calc.py --help
+```
+
+---
+
+## 关联开源文档矩阵
+
+- **国内企业开票与高校报销全量指南**：[siuserxiaowei/chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)（[网页版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/)）
+- **2026 港澳台（香港・澳門・台灣 + 香港英文）ChatGPT & Gemini 實戰手冊**：[siuserxiaowei/hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)（[網頁版](https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/)）
