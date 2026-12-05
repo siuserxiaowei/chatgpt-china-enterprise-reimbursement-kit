@@ -118,12 +118,25 @@ python3 scripts/vat_deduction_calc.py --help
 | **报销开票合规自查与财务说明单生成器** | 自查付款方式、抬头、税目与三流一致性，自动生成附在 OA 报销单后的财务情况说明 | [打开报销合规自查生成器](https://payforgpt.com/tools/invoice-reimbursement-check) |
 | **科研/企业采购验收单与情况说明生成器** | 面向科研课题与企业行政，快速生成软件/信息技术服务采购情况说明与阶段性交付验收单 | [打开采购验收单生成器](https://payforgpt.com/tools/procurement-docs-generator) |
 
+> **2026-12 新增免登录辅助工具（研发 ROI 与风控自查）**：[Codex 与双模型订阅 ROI 计算器](https://payforgpt.com/tools/codex-pro-roi-calculator) · [额度重置倒计时雷达](https://payforgpt.com/tools/quota-reset-tracker) · [AI 订阅 KYC 与封号风险自查](https://payforgpt.com/tools/kyc-ban-risk-check) · [境外付款失败排查与多币种预算](https://payforgpt.com/tools/payment-decline-check) · [ChatGPT Session JSON 本机安全检查](https://payforgpt.com/tools/session-inspector)
+
 ---
 
 ## 核心实务参考指南
 
 如需进一步查阅开票流程、会计处理细节、科研经费科目归类或平台开票对比，可参考以下公开实务文档：
 
+- **2026-12 最新企业开票实务与模型选型对比（2026-12-05 新增）**
+  - [ChatGPT 开票必读：个人转账不能补开单位票，对公与公务卡合规开票指南](https://payforgpt.com/ai-subscriptions/chatgpt-personal-advance-reissue-domestic-vat-invoice-guide)
+  - [12 月企业年底关账采购 AI 软件：当天开票、付款截止日与跨年分批开通清单](https://payforgpt.com/ai-subscriptions/december-year-end-budget-ai-procurement-same-day-invoice)
+  - [企业跨年采购 ChatGPT：一次付款开票后的预付核对、分批开通台账与月末交接](https://payforgpt.com/ai-subscriptions/cross-year-ai-subscription-prepaid-invoice-accounting-guide)
+  - [国自然与高校科研经费结题报销 ChatGPT、Gemini：发票品名与公务卡凭证清单](https://payforgpt.com/ai-subscriptions/nsfc-research-fund-chatgpt-gemini-invoice-category-guide)
+  - [企事业单位电子签采购 AI 订阅：OA 立项、签署授权、对公付款与逐席验收归档](https://payforgpt.com/ai-subscriptions/e-signature-contract-ai-subscription-oa-approval-guide)
+  - [2027 Q1 企业 AI 年度预算立项模板：GPT-6.2、Codex、Gemini 混采测算](https://payforgpt.com/ai-subscriptions/2027-q1-enterprise-ai-budget-proposal-template-guide)
+  - [AI 代充平台发票合规横向对比清单](https://payforgpt.com/compare/daichong-invoice-compliance)
+  - [GPT-6.2 Astra/Sol 与 Claude Fable 5.2/Opus 5.5 怎么选？写代码与防封对比](https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-claude-fable-5-2-opus-5-5-guide-2026)
+  - [GPT-6.2 Astra/Sol 与 Gemini 4 Neon/Carbon 怎么选？榜单实测与订阅决策指南](https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-gemini-4-neon-carbon-guide-2026)
+  - [GPT-6.2 Astra 与 DeepSeek V4.1 Flash 怎么选？免费版够用吗与高频工作对比](https://payforgpt.com/blog/gpt-6-2-astra-vs-deepseek-v4-1-flash-free-enough-2026)
 - **企业报销与开票总览**
   - [ChatGPT 企业报销与国内开票全流程指南](https://payforgpt.com/chatgpt-invoice-reimbursement)
   - [国内增值税数电普票 / 6% 专票开票说明](https://payforgpt.com/invoices)
@@ -170,6 +183,7 @@ python3 scripts/vat_deduction_calc.py --help
 | **[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票全量自查手册 | 一般纳税人企业、小规模/工作室、高校师生 | [打开网页版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
 | **[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)** | 2026 港澳台（香港・澳門・台灣 + 香港英文）ChatGPT & Gemini 實戰與報帳手冊 | 香港/澳門/台灣個人與大灣區跨境團隊 | [打開網頁版](https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/) |
 | **[chatgpt-env-pow-doctor](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor)** | 零依赖 Node.js / Python CLI + Agent Skill：实测 ChatGPT / Codex / Gemini 降智 PoW、IP/ASN 风险与节点延迟 | 开发者、港澳台与内地重度 AI 用户 | [打开仓库](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor) |
+| **[ai-subscription-codex-invoice-handbook](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook)** | 2026 AI 订阅档位、Codex CLI 配置模板、国内 6% 专票核对与港澳台排障速查手册 | 终端开发者、研发主管、采购人员 | [打开仓库](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook) |
 
 ---
 
