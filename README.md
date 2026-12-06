@@ -13,7 +13,7 @@
 
 **简体中文** | [繁體中文](README_ZH-TW.md) | [English](README_EN.md)
 
-[企业对公采购与 6% 专票](https://payforgpt.com/qiye-caigou) · [国内开票报销总指南](https://payforgpt.com/chatgpt-invoice-reimbursement) · [6% 专票抵扣试算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [跨境税负对比计算器](https://payforgpt.com/tools/cross-border-tax-compare) · [三方比价与验收单生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator)
+[ChatGPT 充值与代充](https://payforgpt.com/) · [ChatGPT 国内开票](https://payforgpt.com/invoices) · [企业对公采购与 6% 专票](https://payforgpt.com/qiye-caigou) · [6% 专票抵扣试算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [三方比价与验收单生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator) · [关于 PayForGPT](https://payforgpt.com/about)
 
 </div>
 
