@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-ChatGPT / Gemini 企业采购 6% 增值税专票抵扣与跨境税负对比计算器（本地 CLI 版）
+ChatGPT / Gemini 企业采购 3% 增值税专票抵扣与跨境税负对比计算器（本地 CLI 版）
 
 纯本地运行，不上传任何企业信息。测算结果仅供企业内部预算立项与财税初步评估参考，
 实际入账科目、增值税进项抵扣与研发费用加计扣除请以贵司财务及主管税务机关核定为准。
 
 在线互动网页版（免登录）：
-- 6% 专票抵扣试算器：https://payforgpt.com/qiye-caigou#procurement-calculator
-- 跨境无票 vs 国内 6% 专票税负对比：https://payforgpt.com/tools/cross-border-tax-compare
+- 3% 专票抵扣试算器：https://payforgpt.com/qiye-caigou#procurement-calculator
+- 跨境无票 vs 国内 3% 专票税负对比：https://payforgpt.com/tools/cross-border-tax-compare
 """
 
 from __future__ import annotations
@@ -15,7 +15,10 @@ from __future__ import annotations
 import argparse
 from dataclasses import dataclass
 
-VAT_SPECIAL_RATE = 0.06
+# 2026-12-10 起国内合规企业主体统一开具 3% 小规模/小微企业增值税专用发票；
+# 跨境服务代扣代缴增值税仍按 6% 参考测算，两者不可混用。
+VAT_SPECIAL_RATE = 0.03
+CROSS_BORDER_WITHHOLDING_VAT_RATE = 0.06
 SURTAX_RATE = 0.12  # 城建税(7%) + 教育费附加(3%) + 地方教育附加(2%) 常见参考合计
 
 
@@ -55,13 +58,13 @@ def compute(
     # Path A: Overseas direct USD billing (no China VAT invoice)
     overseas_base_cny = unit_usd * fx_rate * total_units
     # Theoretical cross-border service VAT withholding: base / (1 + 6%) * 6%
-    overseas_withholding_vat = overseas_base_cny / (1.0 + VAT_SPECIAL_RATE) * VAT_SPECIAL_RATE
+    overseas_withholding_vat = overseas_base_cny / (1.0 + CROSS_BORDER_WITHHOLDING_VAT_RATE) * CROSS_BORDER_WITHHOLDING_VAT_RATE
     overseas_surtax = overseas_withholding_vat * SURTAX_RATE
     overseas_total_cash = overseas_base_cny + overseas_withholding_vat + overseas_surtax
     # Potential CIT adjustment exposure if unable to substantiate pre-tax deduction
     overseas_no_invoice_cit_risk = overseas_base_cny * cit_rate
 
-    # Path B: Domestic compliant China VAT invoice (general/high-tech 6% special invoice; small-scale ordinary invoice)
+    # Path B: Domestic compliant China VAT invoice (general/high-tech 3% special invoice; small-scale ordinary invoice)
     domestic_gross = unit_cny * total_units
     if taxpayer in ("general", "hightech"):
         domestic_pretax_cost = domestic_gross / (1.0 + VAT_SPECIAL_RATE)
@@ -103,8 +106,8 @@ def compute(
 
 def format_markdown(r: TaxCompareResult) -> str:
     taxpayer_labels = {
-        "general": "一般纳税人（6% 专票抵扣）",
-        "hightech": "高新技术企业（6% 专票 + 100% 研发加计扣除）",
+        "general": "一般纳税人（3% 专票抵扣）",
+        "hightech": "高新技术企业（3% 专票 + 100% 研发加计扣除）",
         "small": "小规模纳税人 / 工作室（数电普票）",
         "university": "高校 / 科研课题组（合规数电发票入账）",
     }
@@ -119,7 +122,7 @@ def format_markdown(r: TaxCompareResult) -> str:
 | 账面支出金额 | ¥{r.overseas_base_cny:,.2f} | ¥{r.domestic_gross:,.2f} |
 | 跨境代扣代缴 6% 增值税（参考） | +¥{r.overseas_withholding_vat:,.2f} | ¥0.00 |
 | 跨境附加税费（12% 参考） | +¥{r.overseas_surtax:,.2f} | ¥0.00 |
-| 可抵扣 6% 增值税进项税额 | ¥0.00 | -¥{r.domestic_vat_deduction:,.2f} |
+| 可抵扣 3% 增值税进项税额 | ¥0.00 | -¥{r.domestic_vat_deduction:,.2f} |
 | 合规税前扣除 / 研发加计节税估算 | 存在无票纳税调增风险（约 ¥{r.overseas_no_invoice_cit_risk:,.2f}） | -¥{r.domestic_cit_saving:,.2f} |
 | **综合实际净成本参考** | **¥{r.overseas_total_cash:,.2f}（未含调增风险）** | **¥{r.domestic_net_cost:,.2f}** |
 
@@ -130,11 +133,11 @@ def format_markdown(r: TaxCompareResult) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="ChatGPT / Gemini 企业采购 6% 专票抵扣与跨境税负对比计算器（纯本地零上传）"
+        description="ChatGPT / Gemini 企业采购 3% 专票抵扣与跨境税负对比计算器（纯本地零上传）"
     )
     parser.add_argument("--seats", type=int, default=5, help="采购席位数（默认 5）")
     parser.add_argument("--months", type=int, default=12, help="采购月数（默认 12）")
-    parser.add_argument("--unit-cny", type=float, default=1520.0, help="国内含税单价 CNY（默认 1520，即 20x 满 5 席含 6%% 专票参考口径）")
+    parser.add_argument("--unit-cny", type=float, default=1520.0, help="国内含税单价 CNY（默认 1520，即 20x 满 5 席含 3%% 专票参考口径）")
     parser.add_argument("--unit-usd", type=float, default=200.0, help="海外官方美元参考单价 USD（默认 200）")
     parser.add_argument("--fx", type=float, default=7.25, help="美元兑人民币参考汇率（默认 7.25）")
     parser.add_argument(
