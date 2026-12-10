@@ -2,7 +2,7 @@
 
 # ChatGPT & Gemini 內地企業採購、中國大陸增值稅開票與 OA 報銷開源模板庫（2026-2027 實務版）
 
-**專為大灣區跨境團隊、港資／台資內地分公司、研發部門及高校課題組打造的 ChatGPT（Plus / 5x / 20x / Codex）與 Gemini（Pro / Ultra）中國大陸合規採購、數電普票／6% 增值稅專用發票開票、會計分錄與 OA 報銷開源工具箱**
+**專為大灣區跨境團隊、港資／台資內地分公司、研發部門及高校課題組打造的 ChatGPT（Plus / 5x / 20x / Codex）與 Gemini（Pro / Ultra）中國大陸合規採購、數電普票／3% 增值稅專用發票開票、會計分錄與 OA 報銷開源工具箱**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit?color=0f766e&label=Release)](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit/releases)
@@ -11,7 +11,7 @@
 
 [简体中文](README.md) | **繁體中文** | [English](README_EN.md)
 
-[企業對公採購與 6% 專票](https://payforgpt.com/qiye-caigou) · [中國大陸開票報銷指南](https://payforgpt.com/chatgpt-invoice-reimbursement) · [6% 專票抵扣試算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [跨境稅負對比計算器](https://payforgpt.com/tools/cross-border-tax-compare) · [三方比價與驗收單生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator)
+[企業對公採購與 3% 專票](https://payforgpt.com/qiye-caigou) · [中國大陸開票報銷指南](https://payforgpt.com/chatgpt-invoice-reimbursement) · [3% 專票抵扣試算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [跨境稅負對比計算器](https://payforgpt.com/tools/cross-border-tax-compare) · [三方比價與驗收單生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator)
 
 </div>
 
@@ -21,8 +21,8 @@
 
 許多總部位於香港、澳門或台灣，並在深圳、廣州、上海、蘇州等地設有內地子公司（外商獨資 WFOE 或合資主體）的研發與營運團隊，若直接以境外信用卡刷卡訂閱 ChatGPT 或 Gemini，在內地分公司做帳與報銷時常遇四大關卡：
 
-1. **海外英文 Receipt 無法作為內地合法稅前扣除憑證**：內地稅務實務要求境內列支取得國家稅務總局監製的**中國大陸數電增值稅發票**；海外美元收據無 18 位納稅人識別號，亦無法於電子稅務局勾選抵扣 6% 進項稅額。
-2. **「三流合一」審計核查**：內地財務與會計師事務所審計時，重點查核**合同流（採購協議／驗收單）**、**資金流（公對公銀行轉帳／實名支付寶）**與**發票流（數電普票或 6% 專票）**三者主體及金額完全一致。
+1. **海外英文 Receipt 無法作為內地合法稅前扣除憑證**：內地稅務實務要求境內列支取得國家稅務總局監製的**中國大陸數電增值稅發票**；海外美元收據無 18 位納稅人識別號，亦無法於電子稅務局勾選抵扣 3% 進項稅額。
+2. **「三流合一」審計核查**：內地財務與會計師事務所審計時，重點查核**合同流（採購協議／驗收單）**、**資金流（公對公銀行轉帳／實名支付寶）**與**發票流（數電普票或 3% 專票）**三者主體及金額完全一致。
 3. **跨境對公付匯代扣代繳門檻高**：若由內地主體直接向海外匯款，通常須履行代扣代繳 6% 增值稅及附加稅費、準備中文譯本合同與稅務備案，單筆人工與時間成本偏高。
 4. **嚴禁套開「辦公用品」紅線**：以不實貨物品名替票會觸發金稅四期品名比對預警，影響高新技術企業研發費用加計扣除及年度審計。
 
@@ -56,13 +56,13 @@
 
 ## 本機命令列稅負試算工具（Python 3 · 零依賴）
 
-直接於本機終端執行 [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py)，無須連網即可對比「海外美元無票直付（含理論 6% 跨境代扣）」與「內地主體 6% 增值稅專票抵扣」之淨成本：
+直接於本機終端執行 [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py)，無須連網即可對比「海外美元無票直付（含理論 6% 跨境代扣）」與「內地主體 3% 增值稅專票抵扣」之淨成本：
 
 ```bash
-# 內地一般納稅人分公司（5 席 × 12 個月，6% 專票進項抵扣）
+# 內地一般納稅人分公司（5 席 × 12 個月，3% 專票進項抵扣）
 python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer general
 
-# 內地高新技術企業（6% 專票 + 研發費用稅前加計扣除）
+# 內地高新技術企業（3% 專票 + 研發費用稅前加計扣除）
 python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer hightech
 ```
 
@@ -72,8 +72,8 @@ python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer hightech
 
 | 工具名稱 | 核心用途 | 直達連結 |
 | :--- | :--- | :--- |
-| **6% 專票抵扣試算器** | 依團隊人數與訂閱方案，即時測算內地一般納稅人不含稅實際採購成本 | [開啟試算器](https://payforgpt.com/qiye-caigou#procurement-calculator) |
-| **跨境無票 vs 內地 6% 專票稅負對比計算器** | 量化比較海外直刷（含代扣情境）與內地 6% 專票在增值稅及所得稅下的綜合成本 | [開啟對比工具](https://payforgpt.com/tools/cross-border-tax-compare) |
+| **3% 專票抵扣試算器** | 依團隊人數與訂閱方案，即時測算內地一般納稅人不含稅實際採購成本 | [開啟試算器](https://payforgpt.com/qiye-caigou#procurement-calculator) |
+| **跨境無票 vs 內地 3% 專票稅負對比計算器** | 量化比較海外直刷（含代扣情境）與內地 3% 專票在增值稅及所得稅下的綜合成本 | [開啟對比工具](https://payforgpt.com/tools/cross-border-tax-compare) |
 | **三方比價表與項目驗收單一鍵生成器** | 線上填寫項目資訊，一鍵匯出可列印之比價表與項目驗收單 | [開啟生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator) |
 | **報銷合規自檢與財務情況說明生成器** | 核對付款方式、發票抬頭與三流一致性，自動產出 OA 附件說明 | [開啟自檢工具](https://payforgpt.com/tools/invoice-reimbursement-check) |
 | **科研／企業採購驗收單與合同草稿生成器** | 快速產生內地採購立項說明、服務協議草稿與結算證明 | [開啟文檔生成器](https://payforgpt.com/tools/procurement-docs-generator) |
@@ -86,14 +86,14 @@ python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer hightech
 
 本開源模板庫由 **[PayForGPT](https://payforgpt.com/)** 持續維護，協助跨境企業內地分公司、國內企業財務及科研單位合規完成 AI 訂閱採購：
 
-- **企業批量採購公開政策**：**ChatGPT 20x 滿 5 套起 ¥1,520/套含 6% 增值稅專用發票**（支援中國大陸公對公銀行轉帳與電子採購合同）→ [企業對公採購專區](https://payforgpt.com/qiye-caigou)
+- **企業批量採購公開政策**：**ChatGPT 20x 滿 5 套起 ¥1,520/套含 3% 增值稅專用發票**（支援中國大陸公對公銀行轉帳與電子採購合同）→ [企業對公採購專區](https://payforgpt.com/qiye-caigou)
 - **即時價格目錄**：個人／1–4 席／Gemini 方案即時報價請以 [即時價格頁](https://payforgpt.com/price) 與 [Gemini Pro / Ultra 專區](https://payforgpt.com/gemini-pro) 為準。
 
 ### 合規邊界與透明聲明
 
 1. **獨立第三方定位**：PayForGPT 為獨立第三方數位訂閱與採購履約服務提供方，並非 OpenAI、Google 或 Anthropic 官方機構或授權代理。
 2. **付款方式邊界**：僅支援 **支付寶（Alipay）** 與 **中國大陸企業對公／人工銀行轉帳**；**不支援微信支付**，亦不支援 USDT 等任何加密貨幣。
-3. **發票與庫存邊界**：開具中國大陸正規數電增值稅普通發票或 **6% 增值稅專用發票**，嚴禁虛開不實品名；**目前暫無 Claude Pro 自動發貨庫存**（相關文章僅作合規報銷邊界科普）。
+3. **發票與庫存邊界**：開具中國大陸正規數電增值稅普通發票或 **3% 增值稅專用發票**，嚴禁虛開不實品名；**目前暫無 Claude Pro 自動發貨庫存**（相關文章僅作合規報銷邊界科普）。
 4. **退款政策邊界**：一般訂單適用**充值失敗全額退款**；Gemini 土耳其區訂閱適用**質保訂閱，非違規掉訂閱按剩餘天數按比例退款，封號不換**。詳細條款見 [退款政策](https://payforgpt.com/refund)。
 5. **免責聲明**：本倉庫內容僅供財稅流程參考，不構成正式會計師、稅務師或法律意見，實際入帳與抵扣口徑請以貴公司財務及主管稅務機關核定為準。
 
@@ -103,6 +103,6 @@ python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer hightech
 
 | 開源倉庫 | 核心定位 | 線上網頁版（GitHub Pages） |
 | :--- | :--- | :--- |
-| **[chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)**（本倉庫） | 內地 OA 報銷附言、會計分錄、高校比價驗收模板 + Python 6% 專票稅負試算 CLI | [開啟網頁版](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
+| **[chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)**（本倉庫） | 內地 OA 報銷附言、會計分錄、高校比價驗收模板 + Python 3% 專票稅負試算 CLI | [開啟網頁版](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
 | **[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 中國大陸企業與高校科研 ChatGPT & Gemini 採購報銷與合規開票全量自查手冊 | [開啟網頁版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
 | **[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)** | 2026 港澳台（香港・澳門・台灣 + 香港英文）ChatGPT & Gemini 付款與報帳實戰手冊 | [開啟網頁版](https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/) |
