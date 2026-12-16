@@ -126,7 +126,7 @@ def format_markdown(r: TaxCompareResult) -> str:
 | 合规税前扣除 / 研发加计节税估算 | 存在无票纳税调增风险（约 ¥{r.overseas_no_invoice_cit_risk:,.2f}） | -¥{r.domestic_cit_saving:,.2f} |
 | **综合实际净成本参考** | **¥{r.overseas_total_cash:,.2f}（未含调增风险）** | **¥{r.domestic_net_cost:,.2f}** |
 
-> 合规声明：本测算为纯本地公式推演，实际售价请以 https://payforgpt.com/price 实时目录为准，入账与抵扣请以贵司财务核定为准。
+> 合规声明：本测算为纯本地公式推演，默认单价仅为算例。3% 小微企业增值税专票另计开票费用，请使用付款前由开票专线确认的含票单价，入账与抵扣请以贵司财务核定为准。
 > 在线互动版：https://payforgpt.com/tools/cross-border-tax-compare
 """
 
@@ -137,7 +137,7 @@ def main() -> None:
     )
     parser.add_argument("--seats", type=int, default=5, help="采购席位数（默认 5）")
     parser.add_argument("--months", type=int, default=12, help="采购月数（默认 12）")
-    parser.add_argument("--unit-cny", type=float, default=1520.0, help="国内含税单价 CNY（默认 1520，即 20x 满 5 席含 3%% 专票参考口径）")
+    parser.add_argument("--unit-cny", type=float, default=1520.0, help="国内含专票费用单价 CNY（默认 1520 仅为演示，实际单价须在付款前与开票专线确认）")
     parser.add_argument("--unit-usd", type=float, default=200.0, help="海外官方美元参考单价 USD（默认 200）")
     parser.add_argument("--fx", type=float, default=7.25, help="美元兑人民币参考汇率（默认 7.25）")
     parser.add_argument(

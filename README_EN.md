@@ -30,7 +30,7 @@ When IT leads or finance managers at multinational China subsidiaries (WFOEs / j
 <p align="center">
   <img src="assets/01-zhihu-reimburse-3flow-flowchart.png" alt="Foreign USD Receipt Rejection vs Mainland China Electronic VAT Fapiao Three-Flow Compliance Flowchart" width="100%" />
 </p>
-<p align="center"><sub>Figure 1: Common rejection path with overseas USD receipts vs. compliant Mainland China Three-Flow (Contract + Bank Transfer/Alipay + Electronic VAT Fapiao) workflow</sub></p>
+<p align="center"><sub>Figure 1: Common rejection path with overseas USD receipts vs. compliant Mainland China Three-Flow (Contract + Bank Transfer or University Purchasing Card + Electronic VAT Fapiao) workflow</sub></p>
 
 ---
 
@@ -88,13 +88,13 @@ python3 scripts/vat_deduction_calc.py --help
 
 This open-source repository is maintained by **[PayForGPT](https://payforgpt.com/)** to help China-based enterprises, WFOE finance teams, and research institutions obtain compliant China mainland electronic VAT invoices (*fapiao*) for AI subscriptions.
 
-- **Enterprise Bulk Policy (Verified)**: **ChatGPT 20x from 5+ seats at ¥1,520/seat inclusive of 3% China VAT Special Fapiao** (`ChatGPT 20x 满 5 套起 ¥1,520/套含 3% 增值税专用发票`), supporting corporate bank transfer and same-day stamped e-contracts → [Corporate Procurement Portal](https://payforgpt.com/qiye-caigou)
+- **[PayForGPT invoicing](https://payforgpt.com/invoices)**　Standard mainland electronic VAT invoices are available on the same day at the listed price with no surcharge. A 3% special VAT invoice issued by a small enterprise carries an additional fee. For either type, confirm the legal name, service category, authorized payment account (corporate transfer or university purchasing card) and final total with the invoicing team before paying. Personal checkout payments cannot be reissued in an institution’s name.
 - **Live Retail & Team Catalog**: For individual seats, small teams (1–4 seats), or Gemini plans, check live pricing directly on [PayForGPT Pricing](https://payforgpt.com/price) and [Gemini Pro / Ultra](https://payforgpt.com/gemini-pro).
 
 ### Transparency & Compliance Boundaries
 
 1. **Independent Third-Party Provider**: PayForGPT is an independent third-party fulfillment and technical billing service—not an official subsidiary, agency, or affiliate of OpenAI, Google, or Anthropic.
-2. **Supported Payment Methods**: Supports **Alipay** and **Mainland China corporate/manual bank transfers** only. **WeChat Pay and USDT/cryptocurrencies are not supported.**
+2. **Payment methods**　For personal orders, follow the checkout options for Alipay or manual transfer. For institutional invoices, use the account confirmed in advance by the invoicing team. WeChat Pay and cryptocurrencies are unsupported.
 3. **China Mainland VAT Invoices**: Issues genuine Mainland China electronic VAT normal invoices (数电普票) and 3% VAT special invoices (3% 增值税专用发票) strictly matching actual IT/technical services.
 4. **Stock Availability**: Currently fulfills ChatGPT (Plus / 5x / 20x / Codex) and Gemini (Pro / Google AI Ultra). **No Claude Pro auto-delivery stock is currently available** (Claude articles are compliance references only).
 5. **Scoped Refund Policy**: Full refund if top-up/provisioning fails (`充值失败全额退款`). For Gemini Turkey-region subscriptions: guaranteed subscription coverage with pro-rata refund for remaining days if non-violation drop occurs; account bans are not replaced (`质保订阅，非违规掉订阅按剩余天数按比例退款，封号不换`). See [Refund Policy](https://payforgpt.com/refund) for full terms.
