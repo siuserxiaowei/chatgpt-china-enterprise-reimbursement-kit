@@ -12,7 +12,7 @@
 
 [简体中文](README.md) | [繁體中文](README_ZH-TW.md) | **English**
 
-[Corporate Procurement & 3% VAT Fapiao](https://payforgpt.com/qiye-caigou) · [China Fapiao Guide](https://payforgpt.com/chatgpt-invoice-reimbursement) · [3% VAT Deduction Calculator](https://payforgpt.com/qiye-caigou#procurement-calculator) · [Cross-Border Tax Compare](https://payforgpt.com/tools/cross-border-tax-compare) · [Bid & Acceptance Generator](https://payforgpt.com/tools/procurement-bid-acceptance-generator)
+[Corporate procurement](https://payforgpt.com/qiye-caigou) · [University research purchases](https://payforgpt.com/lab) · [Invoicing](https://payforgpt.com/invoices)
 
 </div>
 
@@ -22,15 +22,12 @@
 
 When IT leads or finance managers at multinational China subsidiaries (WFOEs / joint ventures) or domestic R&D teams purchase ChatGPT (Plus / 5x / 20x / Codex) or Gemini (Pro / Google AI Ultra) via personal corporate cards or foreign credit cards, the resulting English USD `Invoice` / `Receipt` is frequently rejected during local tax audits and reimbursement reviews:
 
-1. **Not a Recognized Mainland China Tax Voucher**: Under China's State Taxation Administration (STA) rules, deductible domestic business expenses require official China electronic VAT invoices (*ShuDian Fapiao*, 数电发票) verifiable in the national tax portal. Overseas USD commercial receipts lack a China 18-digit Tax ID (USCC) and cannot be credited for input VAT.
+1. **Income tax and input VAT need different evidence.** For overseas expenses, retain invoices or equivalent receipts and related tax payment records under [Article 11 of the STA rules](https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194804/content.html). A foreign receipt alone does not establish eligibility for a China input VAT credit.
 2. **Broken "Three-Flow Consistency" (三流合一)**: Auditors check that **Contract Flow**, **Fund Flow**, and **Invoice Flow** match the exact legal entity. Personal credit card reimbursements or mismatched billing emails often fail internal compliance checks.
-3. **Cross-Border Withholding Tax Overhead**: Remitting USD overseas for IT services formally requires withholding 6% VAT plus local surtaxes (~12% of VAT), filing translated contracts, and completing cross-border tax filings—creating disproportionate administrative friction for software subscriptions.
+3. **Cross-border purchases.** Ask finance to check any VAT withholding and filing requirements for the transaction. Retain the contract, payment records and tax receipts.
 4. **Improper Invoice Categories ("Office Supplies" Red Line)**: Mislabeling AI software subscriptions as "office supplies" or unrelated goods triggers Golden Tax Phase IV (金税四期) mismatch alerts and jeopardizes High-Tech Enterprise R&D super-deduction claims.
 
-<p align="center">
-  <img src="assets/01-zhihu-reimburse-3flow-flowchart.png" alt="Foreign USD Receipt Rejection vs Mainland China Electronic VAT Fapiao Three-Flow Compliance Flowchart" width="100%" />
-</p>
-<p align="center"><sub>Figure 1: Common rejection path with overseas USD receipts vs. compliant Mainland China Three-Flow (Contract + Bank Transfer or University Purchasing Card + Electronic VAT Fapiao) workflow</sub></p>
+**Reconcile the contract, payment and invoice.** Check the supplier, payee, service period and tax-included total against the signed agreement. Attach proof of delivery.
 
 ---
 
@@ -39,25 +36,25 @@ When IT leads or finance managers at multinational China subsidiaries (WFOEs / j
 | # | File | Target Audience & Scope |
 | :---: | :--- | :--- |
 | 01 | [templates/01-oa-reimbursement-memos.md](templates/01-oa-reimbursement-memos.md) | **6 OA Approval & Reimbursement Memo Templates** covering R&D, Product, Marketing, Admin/IT, University Grants, and Executive sign-off |
-| 02 | [templates/02-accounting-entries-and-tax-codes.md](templates/02-accounting-entries-and-tax-codes.md) | **PRC GAAP Accounting Entries & Tax Classification Codes**: R&D Expense vs. G&A, legitimate IT/software tax categories vs. red-line items, cross-border 6% VAT withholding vs. domestic 3% VAT special fapiao |
+| 02 | [templates/02-accounting-entries-and-tax-codes.md](templates/02-accounting-entries-and-tax-codes.md) | **PRC GAAP Accounting Entries & Tax Classification Codes**: R&D Expense vs. G&A, legitimate IT/software tax categories vs. red-line items, cross-border VAT withholding vs. domestic 3% VAT special fapiao |
 | 03 | [templates/03-university-grant-bid-and-acceptance.md](templates/03-university-grant-bid-and-acceptance.md) | **Three-Vendor Bid Comparison & Project Acceptance Forms** formatted for Chinese universities, NSFC grants, and enterprise audit archives |
 | 04 | [templates/04-dev-team-5-20-50-budget-proposal.md](templates/04-dev-team-5-20-50-budget-proposal.md) | **5 / 20 / 50-Seat R&D Team Budget Model & Offboarding SOP**: Tiered ChatGPT Plus / 5x / 20x / Codex & Gemini Pro / Ultra seat allocation plus employee departure account handover checklist |
 
-<p align="center">
-  <img src="assets/03-b2b-december-closing-timeline.png" alt="Year-End December Closing Timeline for China Enterprise AI Procurement and VAT Fapiao" width="100%" />
-</p>
-<p align="center"><sub>Figure 2: Year-end financial closing timeline — reserve 3–5 business days for corporate bank transfer and Three-Flow verification</sub></p>
+> **NSFC grants.** [NSFC notice No. 764 of 2026](https://www.nsfc.gov.cn/p1/2871/2874/2884/145959.html) takes effect on **2027-01-01**. Document a genuine project-related research purpose and keep compliant invoices or receipts. Do not mislabel subscriptions as office supplies, charge paper editing, polishing, translation or revision to the grant, or disguise fund transfers as prepayments or deposits.
 
-<p align="center">
-  <img src="assets/04-b2b-dev-team-quota-budget-map.png" alt="5 / 20 / 50-Seat R&D Team AI Quota and Budget Allocation Map" width="100%" />
-</p>
-<p align="center"><sub>Figure 3: Tiered seat allocation across 5-person, 20-person, and 50-person engineering teams</sub></p>
+**Year-end close.** Check seat requirements and your finance deadline, then confirm the tax-included quote and invoice date in writing. Allow time for approval and payment. Verify the invoice and file it with the acceptance records.
+
+| Engineering team size | Basic seats | Advanced seats | Premium seats |
+| ---: | ---: | ---: | ---: |
+| 5 | 3 | 2 | 0 |
+| 20 | 12 | 6 | 2 |
+| 50 | 30 | 15 | 5 |
 
 ---
 
 ## Local CLI Tax Comparison Calculator (Python 3 · Zero Dependencies)
 
-Run [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py) completely offline to compare overseas USD direct billing (with theoretical 6% cross-border VAT withholding) against domestic 3% VAT special fapiao input-tax credit and corporate income tax deductions:
+Run [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py) completely offline to compare overseas USD direct billing (with hypothetical VAT withholding) against domestic 3% VAT special fapiao input-tax credit and corporate income tax deductions. Set `--unit-cny` to the written tax-included quote per seat per month. The overseas example assumes extra charges and may count withholding twice. Do not use it to determine actual tax liabilities.
 
 ```bash
 # General taxpayer (3% VAT special fapiao deduction), 5 seats x 12 months
@@ -88,7 +85,7 @@ python3 scripts/vat_deduction_calc.py --help
 
 This open-source repository is maintained by **[PayForGPT](https://payforgpt.com/)** to help China-based enterprises, WFOE finance teams, and research institutions obtain compliant China mainland electronic VAT invoices (*fapiao*) for AI subscriptions.
 
-- **[PayForGPT invoicing](https://payforgpt.com/invoices)**　Standard mainland electronic VAT invoices are available on the same day at the listed price with no surcharge. A 3% special VAT invoice issued by a small enterprise carries an additional fee. For either type, confirm the legal name, service category, authorized payment account (corporate transfer or university purchasing card) and final total with the invoicing team before paying. Personal checkout payments cannot be reissued in an institution’s name.
+- **[PayForGPT invoicing](https://payforgpt.com/invoices) (2026-12-19)** — Domestic China e-invoice (1% general / 3% VAT special invoice; tax-included total quoted separately before payment). Before payment, confirm the billing name, service category and invoice date in writing with **siuserxiaowei** on WeChat for invoicing and support. Confirm the authorized payment account as well. Personal checkout payments cannot be reissued in an institution’s name.
 - **Live Retail & Team Catalog**: For individual seats, small teams (1–4 seats), or Gemini plans, check live pricing directly on [PayForGPT Pricing](https://payforgpt.com/price) and [Gemini Pro / Ultra](https://payforgpt.com/gemini-pro).
 
 ### Transparency & Compliance Boundaries

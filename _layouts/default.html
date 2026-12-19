@@ -20,11 +20,9 @@
   <meta property="og:title" content="{% if page.title and page.title != '' and page.title != 'README' %}{{ page.title }} · {% endif %}{{ site.title }}">
   <meta property="og:description" content="{{ page.description | default: site.description | strip_html | escape }}">
   <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
-  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{{ site.title }}">
   <meta name="twitter:description" content="{{ site.description | escape }}">
-  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png">
 
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
@@ -37,8 +35,7 @@
         "headline": "ChatGPT & Gemini 企业采购、国内增值税开票与 OA 报销开源模板库（2026-2027 实务版）",
         "description": "{{ site.description | escape }}",
         "inLanguage": "{{ page_lang }}",
-        "dateModified": "2026-12-02",
-        "image": "{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png",
+        "dateModified": "2026-12-19",
         "url": "{{ site.url }}{{ site.baseurl }}/",
         "author": {
           "@type": "Organization",
@@ -67,7 +64,7 @@
             "name": "企业批量采购 ChatGPT 20x 能否开具中国大陆 3% 增值税专用发票？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "支持。PayForGPT 的国内数电普通发票支持 0 加点、当天开出（按官网现价开票，不额外加收开票费用）。3% 小微企业增值税专用发票需额外开票费用/税点。无论开具普票或专票，均须在付款前联系开票专线确认抬头、类目、合规付款账户（对公转账或高校公务卡）与最终含票总价，站内个人私账付款无法补开单位抬头。"
+              "text": "支持。PayForGPT 国内数电普票票面税率 1%，专票票面税率 3%，含票实付金额另行报价（付款前书面确认抬头、类目与开票时间）。开票与客服微信 siuserxiaowei（小伟）。"
             }
           },
           {
@@ -75,7 +72,7 @@
             "name": "是否支持微信支付或 USDT 结算？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不支持微信支付或加密货币。个人订单以结算页为准，单位抬头须在付款前向开票专线确认对公转账或高校公务卡账户。"
+              "text": "不支持微信支付或加密货币。个人订单以结算页为准，单位抬头须在付款前向 siuserxiaowei（小伟） 确认对公转账或高校公务卡账户。"
             }
           }
         ]

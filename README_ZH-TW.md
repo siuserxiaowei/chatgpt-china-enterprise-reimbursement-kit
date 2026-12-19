@@ -11,7 +11,7 @@
 
 [简体中文](README.md) | **繁體中文** | [English](README_EN.md)
 
-[企業對公採購與 3% 專票](https://payforgpt.com/qiye-caigou) · [中國大陸開票報銷指南](https://payforgpt.com/chatgpt-invoice-reimbursement) · [3% 專票抵扣試算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [跨境稅負對比計算器](https://payforgpt.com/tools/cross-border-tax-compare) · [三方比價與驗收單生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator)
+[企業對公採購](https://payforgpt.com/qiye-caigou) · [高校科研報銷](https://payforgpt.com/lab) · [開票說明](https://payforgpt.com/invoices)
 
 </div>
 
@@ -21,15 +21,12 @@
 
 許多總部位於香港、澳門或台灣，並在深圳、廣州、上海、蘇州等地設有內地子公司（外商獨資 WFOE 或合資主體）的研發與營運團隊，若直接以境外信用卡刷卡訂閱 ChatGPT 或 Gemini，在內地分公司做帳與報銷時常遇四大關卡：
 
-1. **海外英文 Receipt 無法作為內地合法稅前扣除憑證**：內地稅務實務要求境內列支取得國家稅務總局監製的**中國大陸數電增值稅發票**；海外美元收據無 18 位納稅人識別號，亦無法於電子稅務局勾選抵扣 3% 進項稅額。
+1. **區分所得稅憑證與增值稅抵扣憑證**　境外採購可按[《企業所得稅稅前扣除憑證管理辦法》第十一條](https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194804/content.html)留存境外發票或具有發票性質的收款憑證及相關稅費繳納憑證。僅憑海外收據無法直接抵扣內地增值稅進項稅。
 2. **「三流合一」審計核查**：內地財務與會計師事務所審計時，重點查核**合同流（採購協議／驗收單）**、**資金流（公對公銀行轉帳／高校公務卡）**與**發票流（數電普票或 3% 專票）**三者主體及金額完全一致。
-3. **跨境對公付匯代扣代繳門檻高**：若由內地主體直接向海外匯款，通常須履行代扣代繳 6% 增值稅及附加稅費、準備中文譯本合同與稅務備案，單筆人工與時間成本偏高。
+3. **跨境採購的稅務核對**　購買境外服務時，請財務依實際交易核實增值稅扣繳義務和對外支付備案要求，並備妥合同、付款紀錄和稅費憑證。
 4. **嚴禁套開「辦公用品」紅線**：以不實貨物品名替票會觸發金稅四期品名比對預警，影響高新技術企業研發費用加計扣除及年度審計。
 
-<p align="center">
-  <img src="assets/01-zhihu-reimburse-3flow-flowchart.png" alt="海外美元收據退單 vs 中國大陸數電發票三流合一流程圖" width="100%" />
-</p>
-<p align="center"><sub>圖 1：海外美元收據常見退件路徑 vs 中國大陸合規數電發票「三流合一」標準閉環</sub></p>
+**報帳前先核對三份資料**　將採購合同的簽約主體、服務期和金額，與付款回單的收款方、發票的銷售方及價稅合計逐項核對，另附交付紀錄。
 
 ---
 
@@ -42,21 +39,21 @@
 | 03 | [templates/03-university-grant-bid-and-acceptance.md](templates/03-university-grant-bid-and-acceptance.md) | **高校／科研課題與國企採購歸檔模板**：《三方比價與選型說明表》及《AI 技術服務項目驗收單》 |
 | 04 | [templates/04-dev-team-5-20-50-budget-proposal.md](templates/04-dev-team-5-20-50-budget-proposal.md) | **5 / 20 / 50 人研發團隊年度預算與員工離職帳號回收 SOP**：ChatGPT Plus / 5x / 20x / Codex 與 Gemini 分層配比模型 |
 
-<p align="center">
-  <img src="assets/03-b2b-december-closing-timeline.png" alt="2026 年 12 月內地企業與高校 AI 採購關帳時間軸" width="100%" />
-</p>
-<p align="center"><sub>圖 2：年底財務關帳 4 步節奏（建議預留 3–5 個工作天完成內地對公審批與開票）</sub></p>
+> **國家自然科學基金項目**　[國科金發誠〔2026〕764 號文](https://www.nsfc.gov.cn/p1/2871/2874/2884/145959.html)自 **2027-01-01** 起施行。支出須有與項目相關的真實科研用途及合規票據。不得把訂閱虛列為辦公用品，不得列支論文潤色、編輯、翻譯或修改費用，也不得以預付或預存等方式變相轉移項目資金。
 
-<p align="center">
-  <img src="assets/04-b2b-dev-team-quota-budget-map.png" alt="5 / 20 / 50 人研發團隊 AI 席位配比圖" width="100%" />
-</p>
-<p align="center"><sub>圖 3：5 / 20 / 50 人研發團隊 AI 席位分層與對公採購方案參考</sub></p>
+**年底關帳**　先核對財務截止日和席位需求，再書面確認含票報價與開票時間。按合同付款後，核驗發票並歸檔驗收紀錄。請為審批和轉帳預留時間。
+
+| 研發團隊人數 | 基礎席位 | 進階席位 | 高階席位 |
+| ---: | ---: | ---: | ---: |
+| 5 | 3 | 2 | 0 |
+| 20 | 12 | 6 | 2 |
+| 50 | 30 | 15 | 5 |
 
 ---
 
 ## 本機命令列稅負試算工具（Python 3 · 零依賴）
 
-直接於本機終端執行 [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py)，無須連網即可對比「海外美元無票直付（含理論 6% 跨境代扣）」與「內地主體 3% 增值稅專票抵扣」之淨成本：
+直接於本機終端執行 [`scripts/vat_deduction_calc.py`](./scripts/vat_deduction_calc.py)，無須連網即可對比「海外美元無票直付（跨境代扣假設情境）」與「內地主體 3% 增值稅專票抵扣」的示例成本。請用 `--unit-cny` 輸入付款前書面確認的含票單價。跨境示例包含假設性附加費用，可能重複計入代扣稅額，不能據此認定實際稅負。
 
 ```bash
 # 內地一般納稅人分公司（5 席 × 12 個月，3% 專票進項抵扣）
@@ -86,7 +83,7 @@ python3 scripts/vat_deduction_calc.py --seats 5 --months 12 --taxpayer hightech
 
 本開源模板庫由 **[PayForGPT](https://payforgpt.com/)** 持續維護，協助跨境企業內地分公司、國內企業財務及科研單位合規完成 AI 訂閱採購：
 
-- **[PayForGPT 開票說明](https://payforgpt.com/invoices)**　內地數電普通發票按官網現價開票，支援 0 加點、當天開出。3% 小微企業增值稅專用發票需另付開票費用或稅點。兩種票均須在付款前聯絡開票專線，確認抬頭、類目、合規付款帳戶（對公轉帳或高校公務卡）及最終含票總價。站內個人私帳付款無法補開單位抬頭。
+- **[PayForGPT 開票說明](https://payforgpt.com/invoices)（2026-12-19）**　國內數電普票票面稅率 1%，專票票面稅率 3%，含票實付金額另行報價（付款前書面確認抬頭、類目與開票時間）。開票與客服微信 **siuserxiaowei（小伟）**。付款前請確認對公轉帳或高校公務卡帳戶。站內個人私帳付款無法補開單位抬頭。
 - **即時價格目錄**：個人／1–4 席／Gemini 方案即時報價請以 [即時價格頁](https://payforgpt.com/price) 與 [Gemini Pro / Ultra 專區](https://payforgpt.com/gemini-pro) 為準。
 
 ### 合規邊界與透明聲明
