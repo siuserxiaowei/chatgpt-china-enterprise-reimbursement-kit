@@ -5,9 +5,9 @@
 **面向中国大陆企业（研发 / 产品 / 市场 / 行政 / 管理层）与高校课题组（国自然 / 省部级纵向 / 企业横向课题）的 AI 订阅合规采购、国内数电普票与增值税专用发票开票、会计分录、三方比价与 OA 报销一站式开源工具箱**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit?color=0f766e&label=Release)](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit/releases)
-[![Last Commit](https://img.shields.io/github/last-commit/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit?color=2563eb)](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit/commits/main)
-[![GitHub Stars](https://img.shields.io/github/stars/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit?style=flat&color=f59e0b)](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit/stargazers)
+[![Release](https://img.shields.io/github/v/release/payforgpt/chatgpt-china-enterprise-reimbursement-kit?color=0f766e&label=Release)](https://github.com/payforgpt/chatgpt-china-enterprise-reimbursement-kit/releases)
+[![Last Commit](https://img.shields.io/github/last-commit/payforgpt/chatgpt-china-enterprise-reimbursement-kit?color=2563eb)](https://github.com/payforgpt/chatgpt-china-enterprise-reimbursement-kit/commits/main)
+[![GitHub Stars](https://img.shields.io/github/stars/payforgpt/chatgpt-china-enterprise-reimbursement-kit?style=flat&color=f59e0b)](https://github.com/payforgpt/chatgpt-china-enterprise-reimbursement-kit/stargazers)
 [![Python 3 Zero-Dep](https://img.shields.io/badge/Python-3.8%2B%20Zero--Dep%20CLI-3776ab.svg)](#本地命令行税负对比工具python-3--零依赖)
 [![Templates](https://img.shields.io/badge/Templates-4%20套%20OA%2F财务%2F高校模板-10b981.svg)](#模板目录可直接复制使用)
 
@@ -218,9 +218,9 @@ python3 scripts/vat_deduction_calc.py --help
 
 | 开源仓库 | 核心定位 | 适合人群 | 在线阅读（GitHub Pages） |
 | :--- | :--- | :--- | :--- |
-| **[chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)**（本仓库） | OA 报销附言、会计分录、高校比价验收模板 + Python 增值税专票税负试算 CLI | 企业财务、研发负责人、高校科研助理 | [打开网页版](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
-| **[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票全量自查手册 | 一般纳税人企业、小规模/工作室、高校师生 | [打开网页版](https://siuserxiaowei.github.io/chatgpt-china-invoice-reimbursement-guide/) |
-| **[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)** | 2026 港澳台（香港・澳門・台灣 + 香港英文）ChatGPT & Gemini 實戰與報帳手冊 | 香港/澳門/台灣個人與大灣區跨境團隊 | [打開網頁版](https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/) |
+| **[chatgpt-china-enterprise-reimbursement-kit](https://github.com/payforgpt/chatgpt-china-enterprise-reimbursement-kit)**（本仓库） | OA 报销附言、会计分录、高校比价验收模板 + Python 增值税专票税负试算 CLI | 企业财务、研发负责人、高校科研助理 | [打开网页版](https://payforgpt.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
+| **[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** | 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票全量自查手册 | 一般纳税人企业、小规模/工作室、高校师生 | [打开网页版](https://payforgpt.github.io/chatgpt-china-invoice-reimbursement-guide/) |
+| **[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)** | 2026 港澳台（香港・澳門・台灣 + 香港英文）ChatGPT & Gemini 實戰與報帳手冊 | 香港/澳門/台灣個人與大灣區跨境團隊 | [打開網頁版](https://payforgpt.github.io/hk-macau-chatgpt-guide-2026/) |
 | **[chatgpt-env-pow-doctor](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor)** | 零依赖 Node.js / Python CLI + Agent Skill：实测 ChatGPT / Codex / Gemini 降智 PoW、IP/ASN 风险与节点延迟 | 开发者、港澳台与内地重度 AI 用户 | [打开仓库](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor) |
 | **[ai-subscription-codex-invoice-handbook](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook)** | 2026 AI 订阅档位、Codex CLI 配置模板、国内增值税专票核对与港澳台排障速查手册 | 终端开发者、研发主管、采购人员 | [打开仓库](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook) |
 
@@ -231,10 +231,10 @@ python3 scripts/vat_deduction_calc.py --help
 - **欢迎贡献**：欢迎企业财务、研发管理者、高校科研助理提交 Issue 或 Pull Request，补充不同 OA 系统（如金蝶云星瀚、用友 BIP、泛微 e-cology、高校天财/复翼系统）的字段适配经验。本仓库采用 [MIT License](LICENSE) 开源。
 - **每周自动巡检**：仓库已配置 GitHub Actions 每周一自动校验 Python CLI 脚本与核心工具链接可达性，最新巡检报告见 [`HEALTH.md`](HEALTH.md)。
 
-<a href="https://star-history.com/#siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit&Date">
+<a href="https://star-history.com/#payforgpt/chatgpt-china-enterprise-reimbursement-kit&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit&type=Date" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=payforgpt/chatgpt-china-enterprise-reimbursement-kit&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=payforgpt/chatgpt-china-enterprise-reimbursement-kit&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=payforgpt/chatgpt-china-enterprise-reimbursement-kit&type=Date" width="100%" />
   </picture>
 </a>
